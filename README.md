@@ -2,7 +2,7 @@
 
 Play Yoku's Island Express (PC, Steam) in borderless or windowed mode on a monitor running at more than 60 Hz.
 
-### [Download Here](https://github.com/Vortyne/Yokus-Island-Express-Windowed-Fix/releases/tag/latest)
+### [Download Here](https://github.com/Vortyne/Yokus-Island-Express-Windowed-Fix/releases/latest)
 
 Out of the box, the game only offers windowed and borderless modes when your desktop is set to 60 Hz. On a 120 Hz or 144 Hz monitor it says:
 
